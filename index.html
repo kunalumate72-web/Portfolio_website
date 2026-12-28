@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shantanu Umate — Full Stack Developer</title>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <!-- Theme init BEFORE paint (prevents flash) -->
+    <script>
+        (function () {
+            const saved = localStorage.getItem('theme');
+            const prefersLight = window.matchMedia('(prefers-color-scheme: light)').matches;
+            document.documentElement.setAttribute('data-theme', saved || (prefersLight ? 'light' : 'dark'));
+        })();
+    </script>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Cursor glow (desktop only) -->
+    <div class="cursor-glow" id="cursorGlow"></div>
+
+    <!-- Scroll progress bar -->
+    <div class="scroll-progress" id="scrollProgress"></div>
+
+    <!-- ================= NAV ================= -->
+    <header class="nav-wrap" id="navbar">
+        <div class="container nav-inner">
+            <a href="#header" class="brand">
+                <img src="logo.png" alt="Shantanu logo" class="logo">
+            </a>
+
+            <nav>
+                <ul id="sidemenu">
+                    <li><a href="#header" class="nav-link active">Home</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#services" class="nav-link">Services</a></li>
+                    <li><a href="#portfolio" class="nav-link">Portfolio</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                    <i class="fa-solid fa-xmark menu-close" onclick="closemenu()"></i>
+                </ul>
+            </nav>
+
+            <!-- Theme toggle + Let's Talk + hamburger -->
+            <div class="nav-actions">
+                <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+                    <i class="fa-solid fa-moon"></i>
+                </button>
+                <a href="#contact" class="nav-cta">Let's Talk <i class="fa-solid fa-arrow-right"></i></a>
+                <i class="fa-solid fa-bars menu-open" onclick="openmenu()"></i>
+            </div>
+        </div>
+    </header>
+
+    <!-- ================= HERO ================= -->
+    <section id="header" class="hero">
+        <div class="hero-bg-grid"></div>
+        <div class="orb orb-1"></div>
+        <div class="orb orb-2"></div>
+
+        <div class="container hero-inner">
+            <div class="hero-copy">
+                <span class="hero-badge reveal">
+                    <span class="pulse-dot"></span> Available for freelance & internships
+                </span>
+
+                <p class="hero-eyebrow reveal">Full Stack Developer</p>
+
+                <h1 class="reveal">
+                    Hi, I'm <span class="grad-text">Shantanu Umate</span><br></span>
+                </h1>
+
+                <p class="hero-lead reveal">
+                    I build creative, responsive and user-friendly digital experiences —
+                    turning ideas into clean, functional web & app products.
+                </p>
+
+                <div class="hero-type reveal">
+                    <span id="typedText"></span><span class="type-caret">|</span>
+                </div>
+
+                <div class="hero-actions reveal">
+                    <a href="#portfolio" class="btn btn-primary magnetic">
+                        View My Work <i class="fa-solid fa-arrow-down"></i>
+                    </a>
+                    <a href="public/images/My-CV.pdf" download class="btn btn-ghost magnetic">
+                        <i class="fa-solid fa-download"></i> Download CV
+                    </a>
+                </div>
+
+                <div class="hero-stats reveal">
+                    <div class="stat">
+                        <strong class="counter" data-target="10">0</strong><span>+</span>
+                        <p>Projects Built</p>
+                    </div>
+                    <div class="stat">
+                        <strong class="counter" data-target="3">0</strong><span>+</span>
+                        <p>Core Services</p>
+                    </div>
+                    <div class="stat">
+                        <strong class="counter" data-target="100">0</strong><span>%</span>
+                        <p>Passion & Dedication</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-portrait reveal">
+                <div class="portrait-ring"></div>
+                <div class="portrait-glass" data-tilt>
+                    <img src="image1.png" alt="Shantanu Umate">
+                </div>
+                <div class="float-chip chip-1"><i class="fa-brands fa-html5"></i> HTML</div>
+                <div class="float-chip chip-2"><i class="fa-brands fa-css3-alt"></i> CSS</div>
+                <div class="float-chip chip-3"><i class="fa-brands fa-js"></i> JavaScript</div>
+            </div>
+        </div>
+
+        <a href="#about" class="scroll-hint">
+            <span class="mouse"></span>
+            <small>Scroll</small>
+        </a>
+    </section>
+
+    <!-- ================= ABOUT ================= -->
+    <section id="about">
+        <div class="container">
+            <div class="section-head reveal">
+                <span class="section-tag">01 — About</span>
+                <h2 class="sub-title">About <span class="grad-text">Me</span></h2>
+            </div>
+
+            <div class="row about-row">
+                <div class="about-col-1 reveal">
+                    <div class="about-img-wrap" data-tilt>
+                        <img src="user1.png" alt="Shantanu Umate">
+                        <div class="about-img-glow"></div>
+                    </div>
+                    <div class="about-mini-card">
+                        <i class="fa-solid fa-graduation-cap"></i>
+                        <div>
+                            <strong>B.Tech — Computer Engineering</strong>
+                            <span>Sandipani Technical Campus, Latur</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="about-col-2 reveal">
+                    <p class="about-lead">
+                        I'm a passionate <strong>Full Stack Developer</strong> and Computer Engineering student,
+                        eager to build creative, responsive and user-friendly websites. I enjoy learning new
+                        technologies and solving real-world problems through innovation.
+                    </p>
+
+                    <div class="tab-titles">
+                        <p class="tab-links active-link" onclick="opentab('Skills', event)">Skills</p>
+                        <p class="tab-links" onclick="opentab('Experience', event)">Experience</p>
+                        <p class="tab-links" onclick="opentab('Education', event)">Education</p>
+                    </div>
+
+                    <div class="tab-contents active-tab" id="Skills">
+                        <ul>
+                            <li>
+                                <span><i class="fa-solid fa-pen-nib"></i> UI/UX</span>
+                                Creating intuitive, visually appealing interfaces with user-focused designs,
+                                smooth navigation and seamless digital experiences.
+                            </li>
+                            <li>
+                                <span><i class="fa-solid fa-code"></i> Web Development</span>
+                                Building responsive, modern websites using HTML, CSS, JavaScript and other
+                                technologies for fast, functional, user-friendly experiences.
+                            </li>
+                            <li>
+                                <span><i class="fa-solid fa-mobile-screen"></i> App Development</span>
+                                Developing user-friendly mobile applications with modern technologies,
+                                clean interfaces and smooth performance.
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="tab-contents" id="Experience">
+                        <ul>
+                            <li>
+                                <span><i class="fa-solid fa-briefcase"></i> Web & App Development</span>
+                                Creating responsive websites and user-friendly mobile applications using modern
+                                technologies — focusing on attractive design, smooth functionality and seamless
+                                cross-device experiences.
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="tab-contents" id="Education">
+                        <ul>
+                            <li>
+                                <span>2026</span>
+                                Pursuing B.Tech in Computer Engineering at Sandipani Technical Campus, Latur.
+                            </li>
+                            <li>
+                                <span>2025</span>
+                                Diploma in Computer Engineering at Gramin Technical and Management Campus, Nanded.
+                            </li>
+                            <li>
+                                <span>2023</span>
+                                Passed SSC Board Exam at Vivekanand Madhyamik Vidyalay, Hadgaon.
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="skill-bars">
+                        <div class="skill-bar">
+                            <div class="skill-top"><span>HTML / CSS</span><span>90%</span></div>
+                            <div class="bar"><div class="fill" data-level="90"></div></div>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-top"><span>JavaScript</span><span>75%</span></div>
+                            <div class="bar"><div class="fill" data-level="75"></div></div>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-top"><span>UI / UX Design</span><span>80%</span></div>
+                            <div class="bar"><div class="fill" data-level="80"></div></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= SERVICES ================= -->
+    <section id="services">
+        <div class="container">
+            <div class="section-head reveal">
+                <span class="section-tag">02 — Services</span>
+                <h2 class="sub-title">My <span class="grad-text">Services</span></h2>
+            </div>
+
+            <div class="services-list">
+                <article class="service-card reveal" data-tilt>
+                    <div class="service-icon"><i class="fas fa-code"></i></div>
+                    <h3>Web Design</h3>
+                    <p>Creating modern, responsive and attractive websites with clean layouts, creative
+                        animations, interactive elements and smooth navigation across all devices.</p>
+                    <a href="#contact" class="service-link">Learn more <i class="fa-solid fa-arrow-right"></i></a>
+                    <span class="card-glow"></span>
+                </article>
+
+                <article class="service-card reveal" data-tilt>
+                    <div class="service-icon"><i class="fa-solid fa-crop-simple"></i></div>
+                    <h3>UI/UX Design</h3>
+                    <p>UI/UX Design focused on visually appealing, user-friendly and responsive interfaces —
+                        combining creative layouts with seamless user experiences.</p>
+                    <a href="#contact" class="service-link">Learn more <i class="fa-solid fa-arrow-right"></i></a>
+                    <span class="card-glow"></span>
+                </article>
+
+                <article class="service-card reveal" data-tilt>
+                    <div class="service-icon"><i class="fa-solid fa-mobile-screen-button"></i></div>
+                    <h3>App Design</h3>
+                    <p>Designing intuitive, visually appealing mobile applications with modern interfaces,
+                        smooth navigation, interactive features and responsive layouts.</p>
+                    <a href="#contact" class="service-link">Learn more <i class="fa-solid fa-arrow-right"></i></a>
+                    <span class="card-glow"></span>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= PORTFOLIO ================= -->
+    <section id="portfolio">
+        <div class="container">
+            <div class="section-head reveal">
+                <span class="section-tag">03 — Portfolio</span>
+                <h2 class="sub-title">My <span class="grad-text">Work</span></h2>
+            </div>
+
+            <div class="work-list">
+                <article class="work reveal">
+                    <img src="work1.webp" alt="Resume Scanner Website">
+                    <div class="layer">
+                        <span class="work-tag">Web App</span>
+                        <h3>Resume Scanner Website</h3>
+                        <p>Analyzes resumes, evaluates skills and provides instant improvement suggestions.</p>
+                        <a href="#" class="work-link"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                    </div>
+                </article>
+
+                <article class="work reveal">
+                    <img src="work2.webp" alt="Movie Website">
+                    <div class="layer">
+                        <span class="work-tag">Frontend</span>
+                        <h3>Movie Website</h3>
+                        <p>Showcases popular movies, details and an engaging browsing experience.</p>
+                        <a href="#" class="work-link"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                    </div>
+                </article>
+
+                <article class="work reveal">
+                    <img src="work3.webp" alt="Task Manager Website">
+                    <div class="layer">
+                        <span class="work-tag">Productivity</span>
+                        <h3>Task Manager Website</h3>
+                        <p>Organizes daily tasks, tracks progress and improves productivity.</p>
+                        <a href="#" class="work-link"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                    </div>
+                </article>
+            </div>
+
+            <div class="center">
+                <a href="#" class="btn btn-primary magnetic">See More <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= CONTACT ================= -->
+    <section id="contact">
+        <div class="container">
+            <div class="section-head reveal">
+                <span class="section-tag">04 — Contact</span>
+                <h2 class="sub-title">Let's Work <span class="grad-text">Together</span></h2>
+            </div>
+
+            <div class="row contact-row">
+                <div class="contact-left reveal">
+                    <p class="contact-lead">
+                        Have a project in mind or just want to say hi? I'm always open to new
+                        opportunities and collaborations.
+                    </p>
+
+                    <a href="mailto:kunalumate@gmail.com" class="contact-item">
+                        <i class="fa-solid fa-paper-plane"></i>
+                        <div><span>Email</span><strong>kunalumate@gmail.com</strong></div>
+                    </a>
+
+                    <a href="tel:+918999059678" class="contact-item">
+                        <i class="fa-solid fa-phone"></i>
+                        <div><span>Phone</span><strong>+91 89990 59678</strong></div>
+                    </a>
+
+                    <div class="contact-item static">
+                        <i class="fa-solid fa-location-dot"></i>
+                        <div><span>Location</span><strong>Nanded / Latur, Maharashtra, India</strong></div>
+                    </div>
+
+                    <div class="social-icons">
+                        <a href="https://www.facebook.com/share/1A6zZeon7Z/" target="_blank" rel="noopener" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="https://github.com/kunalumate72-web" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                        <a href="https://www.instagram.com/invites/contact/?utm_source=ig_contact_invite&utm_medium=copy_link&utm_content=s3orugc" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    </div>
+
+                    <a href="My-CV.pdf" download class="btn btn-primary magnetic">
+                        <i class="fa-solid fa-download"></i> Download CV
+                    </a>
+                </div>
+
+                <div class="contact-right reveal">
+                    <form name="submit-to-google-sheet" class="glass-form">
+                        <div class="form-row">
+                            <div class="field">
+                                <input type="text" name="Name" placeholder=" " required>
+                                <label>Your Name</label>
+                            </div>
+                            <div class="field">
+                                <input type="email" name="Email" placeholder=" " required>
+                                <label>Your Email</label>
+                            </div>
+                        </div>
+
+                        <div class="field">
+                            <textarea name="Message" rows="6" placeholder=" " required></textarea>
+                            <label>Your Message</label>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-full">
+                            <span>Send Message</span>
+                            <i class="fa-solid fa-paper-plane"></i>
+                        </button>
+
+                        <p class="form-status" id="formStatus"></p>
+                    </form>
+                </div>
+            </div>
+        </div>
+
+        <footer class="copyright">
+            <p>© 2026 Shantanu Umate. Crafted with <i class="fa-solid fa-heart"></i> All Rights Reserved.</p>
+        </footer>
+    </section>
+
+    <!-- Back to top -->
+    <button class="back-top" id="backTop" aria-label="Back to top">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
